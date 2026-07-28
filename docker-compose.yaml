@@ -20,7 +20,7 @@ services:
       DISABLE_REGISTRATION: '${DISABLE_REGISTRATION:-true}'
       RUN_CRON: 'true'
       COOKIE_USE_TOP_LEVEL_DOMAIN: 'false'
-      COOKIE_DOMAIN: 'postiz.abdalla.dpdns.org'
+      COOKIE_DOMAIN: 'postiz.abdallanassar.tech'
       COOKIE_SECURE: 'true'
       COOKIE_SAME_SITE: 'lax'
 
